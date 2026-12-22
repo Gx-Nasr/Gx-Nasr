@@ -19,7 +19,7 @@
   <a href="https://linkedin.com/in/nasr-eddine-eladaoui-348334355">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="https://gx-nasr.github.io/Gx-Web/">
+  <a href="https://nasr-eddine-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="https://leetcode.com/u/Gx-Nasr/">
