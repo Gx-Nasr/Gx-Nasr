@@ -83,8 +83,6 @@
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
-
 <img src="https://komarev.com/ghpvc/?username=Gx-Nasr&style=for-the-badge&color=7AA2F7"/>
 
 </div>
