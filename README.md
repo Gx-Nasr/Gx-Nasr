@@ -37,21 +37,15 @@
 {
   "role": "Software Engineering Student",
   "school": "42 Network / 1337",
-  "os": "Ubuntu Linux",
   "languages": [
     "C",
-    "Python",
-    "Node.js (Learning)"
+    "Python"
   ],
   "interests": [
     "Algorithms",
     "Systems Programming",
     "Problem Solving",
     "Open Source"
-  ],
-  "currently_learning": [
-    "Node.js",
-    "FastAPI"
   ]
 }
 ```
